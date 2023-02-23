@@ -37,6 +37,8 @@ C:\Program Files\Autodesk\3ds Max 2024\Python\lib\site-packages
   - `C:\Users\hanne\AppData\Roaming\Python\Python39\site-packages` ⚠️ BUT SHARED WITH NON MAX PYTHON !!!
 - usermacros mcr to 
   - `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
+
+### packages / plugins are advanced, skip for now
 - [packages?](https://help.autodesk.com/view/3DSMAX/2020/ENU/?guid=__developer_writing_plug_ins_packaging_plugins_packagexml_example_html)
 - plugins - [package plugins](https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=Max_Developer_Help_writing_plug_ins_plugin_package_packaging_plugins_html) 
   - `C:\Users\hanne\AppData\Roaming\Autodesk\ApplicationPlugins\MyPlugin`
