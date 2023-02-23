@@ -2,6 +2,8 @@ commands:
 - list
 - search
 - install
+  - when installing something that already is installed. say it's already installed and return true/success
+  - when forcing reinstall, check if there is a default plugin. if there is, do we uninstall the default one?
 - uninstall
 
 plugin commands
