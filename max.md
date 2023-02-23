@@ -19,13 +19,20 @@ C:\Program Files\Autodesk\3ds Max 2024\Python\lib\site-packages
 
 `getDir #userMacros` -> `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
 
-### packages / plugins are advanced, skip for now
+# packages / plugins are advanced
+
+we should package everything.
+even just a single maxscript.
+seems most compatible with what we want. but extra work 
+
+this is the link [package plugins](https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=Max_Developer_Help_writing_plug_ins_plugin_package_packaging_plugins_html) 
+
+#### extra info (not needed)
 - [packages?](https://help.autodesk.com/view/3DSMAX/2020/ENU/?guid=__developer_writing_plug_ins_packaging_plugins_packagexml_example_html)
-- plugins - [package plugins](https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=Max_Developer_Help_writing_plug_ins_plugin_package_packaging_plugins_html) 
+- plugins - 
   - `C:\Users\hanne\AppData\Roaming\Autodesk\ApplicationPlugins\MyPlugin`
 - good sample plugin. from macroscript! https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=Max_Developer_Help_writing_plug_ins_plugin_package_packagexml_example_html
 
+- lots of tips on packaging and [new pipeline stuff](https://help.autodesk.com/view/3DSMAX/2022/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D) from max 2022 https://cganimator.com/how-to-manage-tools-part-1-scripts-featuring-new-pipeline-integration/
 
 open the [plugin manager](https://knowledge.autodesk.com/support/3ds-max/learn-explore/caas/CloudHelp/cloudhelp/2020/ENU/3DSMax-Customizing/files/GUID-68E2273A-6E4A-4995-B40E-18D6575E2823-htm.html) from the menu: `customize/plug-in manager`. The plug-in manager only shows C++ plugins, not scripted ones.
-
-- lots of tips on packaging and [new pipeline stuff](https://help.autodesk.com/view/3DSMAX/2022/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D) from max 2022 https://cganimator.com/how-to-manage-tools-part-1-scripts-featuring-new-pipeline-integration/
