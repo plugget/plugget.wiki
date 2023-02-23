@@ -39,6 +39,7 @@ C:\Program Files\Autodesk\3ds Max 2024\Python\lib\site-packages
 - [packages?](https://help.autodesk.com/view/3DSMAX/2020/ENU/?guid=__developer_writing_plug_ins_packaging_plugins_packagexml_example_html)
 
 
+`getDir #userMacros` -> `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
 
 
 
