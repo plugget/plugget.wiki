@@ -1,5 +1,3 @@
-
-## max
 1. install pip `"C:\Program Files\Autodesk\3ds Max 2024\Python\python.exe" -m ensurepip --upgrade`
 2. install pip random pip package `"C:\Program Files\Autodesk\3ds Max 2024\Python\python.exe" -m pip install --user pillow`
 3. they are installed too `c:\users\hanne\appdata\roaming\python\python39\site-packages`
