@@ -38,14 +38,12 @@ C:\Program Files\Autodesk\3ds Max 2024\Python\lib\site-packages
 - usermacros mcr to 
   - `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
 
+`getDir #userMacros` -> `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
+
 ### packages / plugins are advanced, skip for now
 - [packages?](https://help.autodesk.com/view/3DSMAX/2020/ENU/?guid=__developer_writing_plug_ins_packaging_plugins_packagexml_example_html)
 - plugins - [package plugins](https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=Max_Developer_Help_writing_plug_ins_plugin_package_packaging_plugins_html) 
   - `C:\Users\hanne\AppData\Roaming\Autodesk\ApplicationPlugins\MyPlugin`
-
-
-
-`getDir #userMacros` -> `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
 
 open the [plugin manager](https://knowledge.autodesk.com/support/3ds-max/learn-explore/caas/CloudHelp/cloudhelp/2020/ENU/3DSMax-Customizing/files/GUID-68E2273A-6E4A-4995-B40E-18D6575E2823-htm.html) from the menu: `customize/plug-in manager`. The plug-in manager only shows C++ plugins, not scripted ones.
 
