@@ -1,1 +1,43 @@
-Welcome to the plugget wiki!
+commands:
+- list
+- search
+- install
+- uninstall
+
+plugin commands
+- enable
+- disable
+
+optional commands
+- help: launch docs url
+- launch / run / open / show
+
+## blender
+- install scripts & modules to `C:\Users\hanne\AppData\Roaming\Blender Foundation\Blender\3.2\scripts` `bpy.utils.script_path_user()`
+- install addons to user script folder `C:\Users\hanne\AppData\Roaming\Blender Foundation\Blender\3.2\scripts\addons`
+
+## max
+1. install pip `"C:\Program Files\Autodesk\3ds Max 2024\Python\python.exe" -m ensurepip --upgrade`
+2. install pip random pip package `"C:\Program Files\Autodesk\3ds Max 2024\Python\python.exe" -m pip install --user pillow`
+3. they are installed too `c:\users\hanne\appdata\roaming\python\python39\site-packages`
+4. paths loaded in max:
+```
+C:\Program Files\Autodesk\3ds Max 2024\python39.zip
+C:\Program Files\Autodesk\3ds Max 2024\Python\DLLs
+C:\Program Files\Autodesk\3ds Max 2024\Python\lib
+C:\Program Files\Autodesk\3ds Max 2024
+C:\Users\hanne\AppData\Roaming\Python\Python39\site-packages
+C:\Program Files\Autodesk\3ds Max 2024\Python
+C:\Program Files\Autodesk\3ds Max 2024\Python\lib\site-packages
+```
+
+
+- install plugins to `C:\Users\hanne\AppData\Roaming\Python\Python39\site-packages` ⚠️ BUT SHARED WITH NON MAX PYTHON !!!
+- usermacros mcr to `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
+- [packages?](https://help.autodesk.com/view/3DSMAX/2020/ENU/?guid=__developer_writing_plug_ins_packaging_plugins_packagexml_example_html)
+
+
+
+
+
+
