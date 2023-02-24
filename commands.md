@@ -45,9 +45,8 @@ import | Installs all the packages in a file.
 - [sync](https://docs.chocolatey.org/en-us/choco/commands/sync) - synchronizes against system installed software - generates missing packages
 - [support](https://docs.chocolatey.org/en-us/choco/commands/support) - provides support information
 - [sources](https://docs.chocolatey.org/en-us/choco/commands/sources) - view and configure default sources (alias for source)
-- source - view and configure default sources
-- [setapikey](https://docs.chocolatey.org/en-us/choco/commands/setapikey) - retrieves, saves or deletes an apikey for a particular 
-- [source](https://docs.chocolatey.org/en-us/choco/commands/source) (alias for apikey)
+- [source](https://docs.chocolatey.org/en-us/choco/commands/source)  - view and configure default sources
+- [setapikey](https://docs.chocolatey.org/en-us/choco/commands/setapikey) - retrieves, saves or deletes an apikey for a particular source (alias for apikey)
 - [search](https://docs.chocolatey.org/en-us/choco/commands/search) - searches remote or local packages (alias for list)
 - [push](https://docs.chocolatey.org/en-us/create/commands/push) - pushes a compiled nupkg or intunewin file to a source
 - [pin](https://docs.chocolatey.org/en-us/choco/commands/pin) - suppress upgrades for a package
