@@ -45,10 +45,6 @@ import | Installs all the packages in a file.
 - [synchronize](https://docs.chocolatey.org/en-us/choco/commands/synchronize) - synchronizes against system installed software - generates missing packages
 - [sync](https://docs.chocolatey.org/en-us/choco/commands/sync) - synchronizes against system installed software - generates missing packages
 - [support](https://docs.chocolatey.org/en-us/choco/commands/support) - provides support information
-- [sources](https://docs.chocolatey.org/en-us/choco/commands/sources) - view and configure default sources (alias for source)
-- [source](https://docs.chocolatey.org/en-us/choco/commands/source)  - view and configure default sources
-- [setapikey](https://docs.chocolatey.org/en-us/choco/commands/setapikey) - retrieves, saves or deletes an apikey for a particular source (alias for apikey)
-- [search](https://docs.chocolatey.org/en-us/choco/commands/search) - searches remote or local packages (alias for list)
 - [push](https://docs.chocolatey.org/en-us/create/commands/push) - pushes a compiled nupkg or intunewin file to a source
 - [pin](https://docs.chocolatey.org/en-us/choco/commands/pin) - suppress upgrades for a package
 - [pack](https://docs.chocolatey.org/en-us/create/commands/pack) - packages nuspec, scripts, and other Chocolatey package resources into a nupkg file
@@ -56,17 +52,24 @@ import | Installs all the packages in a file.
 - [optimize](https://docs.chocolatey.org/en-us/choco/commands/optimize) - optimizes installation, reducing space usage
 - [new](https://docs.chocolatey.org/en-us/create/commands/new) - generates files necessary for a chocolatey package from a template
 - [list](https://docs.chocolatey.org/en-us/choco/commands/list) - lists remote or local packages
+- [search](https://docs.chocolatey.org/en-us/choco/commands/search) - searches remote or local packages (alias for list)
+- [find](https://docs.chocolatey.org/en-us/choco/commands/find) - searches remote or local packages (alias for search)
 - [install](https://docs.chocolatey.org/en-us/choco/commands/install) - installs packages from various sources
 - [info](https://docs.chocolatey.org/en-us/choco/commands/info) - retrieves package information. Shorthand for choco search pkgname --exact --verbose
 - [help](https://docs.chocolatey.org/en-us/choco/commands/help) - displays top level help information for choco
-- [find](https://docs.chocolatey.org/en-us/choco/commands/find) - searches remote or local packages (alias for search)
 - [features](https://docs.chocolatey.org/en-us/choco/commands/features) - view and configure choco features (alias for feature)
 - [feature](https://docs.chocolatey.org/en-us/choco/commands/feature) - view and configure choco features
 - [export](https://docs.chocolatey.org/en-us/choco/commands/export) - exports list of currently installed packages
 - [download](https://docs.chocolatey.org/en-us/choco/commands/download) - downloads packages - optionally internalizing all remote resources
 - [convert](https://docs.chocolatey.org/en-us/create/commands/convert) - converts packages from one type to another type
 - [config](https://docs.chocolatey.org/en-us/choco/commands/config) - Retrieve and configure config file settings
+
+source
+- [sources](https://docs.chocolatey.org/en-us/choco/commands/sources) - view and configure default sources (alias for source)
+- [source](https://docs.chocolatey.org/en-us/choco/commands/source)  - view and configure default sources
+- [setapikey](https://docs.chocolatey.org/en-us/choco/commands/setapikey) - retrieves, saves or deletes an apikey for a particular source (alias for apikey)
 - [apikey](https://docs.chocolatey.org/en-us/create/commands/api-key) - retrieves, saves or deletes an apikey for a particular source
+
 
 ### PIP
 
