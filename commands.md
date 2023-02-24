@@ -100,3 +100,34 @@ MANAGING PIP ITSELF
 - [pip config](https://pip.pypa.io/en/stable/cli/pip_config/)
 - [pip debug](https://pip.pypa.io/en/stable/cli/pip_debug/)
 
+
+### Scoop
+```
+alias          Manage scoop aliases
+bucket         Manage Scoop buckets
+cache          Show or clear the download cache
+checkup        Check for potential problems
+cleanup        Cleanup apps by removing old versions
+config         Get or set configuration values
+create         Create a custom app manifest
+help           Show help for a command
+hold           Hold an app to disable updates
+home           Opens the app homepage
+info           Display information about an app
+install        Install apps
+prefix         Returns the path to the specified app
+reset          Reset an app to resolve conflicts
+search         Search available apps
+status         Show status and check for new app versions
+unhold         Unhold an app to enable updates
+uninstall      Uninstall an app
+update         Update apps, or Scoop itself
+virustotal     Look for app's hash on virustotal.com
+which          Locate a shim/executable (similar to 'which' on Linux)
+
+list stuff
+export         Exports (an importable) list of installed apps
+list           List installed apps
+depends        List dependencies for an app
+
+```
