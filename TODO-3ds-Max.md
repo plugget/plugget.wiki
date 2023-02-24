@@ -36,3 +36,15 @@ this is the link [package plugins](https://help.autodesk.com/view/MAXDEV/2022/EN
 - lots of tips on packaging and [new pipeline stuff](https://help.autodesk.com/view/3DSMAX/2022/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D) from max 2022 https://cganimator.com/how-to-manage-tools-part-1-scripts-featuring-new-pipeline-integration/
 
 open the [plugin manager](https://knowledge.autodesk.com/support/3ds-max/learn-explore/caas/CloudHelp/cloudhelp/2020/ENU/3DSMax-Customizing/files/GUID-68E2273A-6E4A-4995-B40E-18D6575E2823-htm.html) from the menu: `customize/plug-in manager`. The plug-in manager only shows C++ plugins, not scripted ones.
+
+Python code to print installed maxscripts to console, [source](https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=GUID-3DC75DDE-E4BC-4033-ABA9-A42063036CB9) 
+```python
+import pymxs
+pymxs.runtime.macros.list()
+```
+
+Maxscript:
+```maxscript
+myStringStream = stringStream ""
+macros.list to:myStringStream
+```
