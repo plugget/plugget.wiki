@@ -66,3 +66,32 @@ import | Installs all the packages in a file.
 - [convert](https://docs.chocolatey.org/en-us/create/commands/convert) - converts packages from one type to another type
 - [config](https://docs.chocolatey.org/en-us/choco/commands/config) - Retrieve and configure config file settings
 - [apikey](https://docs.chocolatey.org/en-us/create/commands/api-key) - retrieves, saves or deletes an apikey for a particular source
+
+### PIP
+
+ENVIRONMENT MANAGEMENT AND INTROSPECTION
+
+- [pip install](https://pip.pypa.io/en/stable/cli/pip_install/)
+- [pip uninstall](https://pip.pypa.io/en/stable/cli/pip_uninstall/)
+- [pip inspect](https://pip.pypa.io/en/stable/cli/pip_inspect/)
+- [pip list](https://pip.pypa.io/en/stable/cli/pip_list/)
+- [pip show](https://pip.pypa.io/en/stable/cli/pip_show/)
+- [pip freeze](https://pip.pypa.io/en/stable/cli/pip_freeze/)
+- [pip check](https://pip.pypa.io/en/stable/cli/pip_check/)
+
+HANDLING DISTRIBUTION FILES
+
+- [pip download](https://pip.pypa.io/en/stable/cli/pip_download/)
+- [pip wheel](https://pip.pypa.io/en/stable/cli/pip_wheel/)
+- [pip hash](https://pip.pypa.io/en/stable/cli/pip_hash/)
+
+PACKAGE INDEX INFORMATION
+
+- [pip search](https://pip.pypa.io/en/stable/cli/pip_search/)
+
+MANAGING PIP ITSELF
+
+- [pip cache](https://pip.pypa.io/en/stable/cli/pip_cache/)
+- [pip config](https://pip.pypa.io/en/stable/cli/pip_config/)
+- [pip debug](https://pip.pypa.io/en/stable/cli/pip_debug/)
+
