@@ -3,6 +3,7 @@
 - uninstall
 - list
 - search (find)
+- enable/disable (optional?)
 
 todo
 - export
