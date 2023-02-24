@@ -1,12 +1,13 @@
 ### plugget commands
-- install
+- install (import is in install requirements in PIP)
 - uninstall
 - list
+- search (find)
 
 todo
 - export
 - import 
-- info
+- info / show
 - upgrade
 
 ## Reference
