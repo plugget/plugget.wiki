@@ -74,11 +74,11 @@ ENVIRONMENT MANAGEMENT AND INTROSPECTION
 
 - [pip install](https://pip.pypa.io/en/stable/cli/pip_install/)
 - [pip uninstall](https://pip.pypa.io/en/stable/cli/pip_uninstall/)
-- [pip inspect](https://pip.pypa.io/en/stable/cli/pip_inspect/)
+- [pip inspect](https://pip.pypa.io/en/stable/cli/pip_inspect/) Show info about your py environment
 - [pip list](https://pip.pypa.io/en/stable/cli/pip_list/)
-- [pip show](https://pip.pypa.io/en/stable/cli/pip_show/)
+- [pip show](https://pip.pypa.io/en/stable/cli/pip_show/) Show information about one or more installed packages
 - [pip freeze](https://pip.pypa.io/en/stable/cli/pip_freeze/)
-- [pip check](https://pip.pypa.io/en/stable/cli/pip_check/)
+- [pip check](https://pip.pypa.io/en/stable/cli/pip_check/) Verify installed packages have compatible dependencies
 
 HANDLING DISTRIBUTION FILES
 
