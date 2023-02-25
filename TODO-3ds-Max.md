@@ -48,3 +48,12 @@ Maxscript:
 myStringStream = stringStream ""
 macros.list to:myStringStream
 ```
+
+## macroscript
+- maxscript info on macros https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=GUID-3DC75DDE-E4BC-4033-ABA9-A42063036CB9
+- failing to install a macro from a script file (if macro file doesn't end in `.mcr`)
+- ⚠️ using macros.load doesnt refresh max macros currently
+- execute macro works after restarting. e.g. `macros.run "3d-io" "FlatironMultiBake"`
+
+
+
