@@ -50,10 +50,19 @@ macros.list to:myStringStream
 ```
 
 ## macroscript
-- maxscript info on macros https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=GUID-3DC75DDE-E4BC-4033-ABA9-A42063036CB9
-- failing to install a macro from a script file (if macro file doesn't end in `.mcr`)
-- ⚠️ using macros.load doesnt refresh max macros currently
+- maxscript [info on macros ](https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=GUID-3DC75DDE-E4BC-4033-ABA9-A42063036CB9)
+
+⚠️ if macro file doesn't end in `.mcr`, then copying it to the appdata folder won't auto install the macro on startup
+We can manually execute the script. Use double slashes for the path 
+`FileIn "C:\\Users\\hanne\\AppData\\Local\\Autodesk\\3dsMax\2024 - 64bit\\ENU\\usermacros\\test\\FlatironMultiBake.mcr"`
+This creates a new macroscript in the user's macroscript folder.
+
+⚠️ using macros.load doesnt refresh max macros currently, but this does
+```maxscript
+a = getDir #userMacros
+macros.load(a)
+```
+
 - execute macro works after restarting. e.g. `macros.run "3d-io" "FlatironMultiBake"`
 
-
-
+[test](file:///C:/Users/hanne/Documents/)
