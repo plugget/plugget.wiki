@@ -14,4 +14,9 @@ optional commands
 - help: launch docs url
 - launch / run / open / show
 
+Support "any" app. even if not coded for it. if the app has python.
+e.g. install generic qt tool, with qt dependency
+- find PATH
+- "pip" install module to path, or clone repo to path.
+
 
