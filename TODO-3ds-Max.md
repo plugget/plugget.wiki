@@ -68,5 +68,3 @@ macros.load(a)
 ```
 
 - execute macro works after restarting. e.g. `macros.run "3d-io" "FlatironMultiBake"`
-
-[test](file:///C:/Users/hanne/Documents/)
