@@ -66,5 +66,9 @@ This creates a new macroscript in the user's macroscript folder.
 a = getDir #userMacros
 macros.load(a)
 ```
+```python
+import pymxs
+folder_path = pymxs.runtime.getDir("#userMacros")
+```
 
 - execute macro works after restarting. e.g. `macros.run "3d-io" "FlatironMultiBake"`
