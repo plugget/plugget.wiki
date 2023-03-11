@@ -69,6 +69,7 @@ macros.load(a)
 ```python
 import pymxs
 folder_path = pymxs.runtime.getDir("#userMacros")
+pymxs.runtime.macros.load(folder_path)
 ```
 
 - execute macro works after restarting. e.g. `macros.run "3d-io" "FlatironMultiBake"`
