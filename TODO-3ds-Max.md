@@ -18,7 +18,7 @@ C:\Program Files\Autodesk\3ds Max 2024\Python\lib\site-packages
 	  - docs on [user settings folder](https://help.autodesk.com/view/3DSMAX/2023/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D), or [open](file:////C:\Users\hanne\AppData\Roaming\Python\Python39\site-packages) user settings folder
 - usermacros mcr to 
   - `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
-	  - see ADSK_3DSMAX_MACROS_ADDON_DIR for additional paths, more info [here](https://help.autodesk.com/view/3DSMAX/2023/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D)
+	  - see ADSK_3DSMAX_MACROS_ADDON_DIR for additional paths, more info [here](https://help.autodesk.com/view/3DSMAX/2023/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D), or [open in explorer](file:////C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024%20-%2064bit\ENU\usermacros)
 - icons, ...
 
 `getDir #userMacros` -> `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
