@@ -15,7 +15,7 @@ C:\Program Files\Autodesk\3ds Max 2024\Python\lib\site-packages
 - install plugins to 
   - `C:\Users\hanne\AppData\Roaming\Python\Python39\site-packages` ⚠️ BUT SHARED WITH NON MAX PYTHON !!!
 	  - we can isntall here by default, but let user provide a path to install to instead. if they env manage their scripts.
-	  - see [user settings folder](https://help.autodesk.com/view/3DSMAX/2023/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D)
+	  - docs on [user settings folder](https://help.autodesk.com/view/3DSMAX/2023/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D), or [open](file:////C:\Users\hanne\AppData\Roaming\Python\Python39\site-packages) user settings folder
 - usermacros mcr to 
   - `C:\Users\hanne\AppData\Local\Autodesk\3dsMax\2024 - 64bit\ENU\usermacros`
 	  - see ADSK_3DSMAX_MACROS_ADDON_DIR for additional paths, more info [here](https://help.autodesk.com/view/3DSMAX/2023/ENU/?guid=GUID-EB50FC81-2E90-4CEA-884D-A8C6DE45BC0D)
