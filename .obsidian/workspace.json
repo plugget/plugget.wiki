@@ -32,6 +32,18 @@
             }
           },
           {
+            "id": "a5fcf42889d6f58c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Krita.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "ec561fba229add6e",
             "type": "leaf",
             "state": {
@@ -44,7 +56,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -110,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TODO-freecad.md",
+                "file": "Krita.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "TODO-freecad.md",
+                "file": "Krita.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "TODO-freecad.md"
+                "file": "Krita.md"
               }
             }
           }
@@ -171,10 +183,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "3da75ad622bd3028",
+  "active": "a5fcf42889d6f58c",
   "lastOpenFiles": [
-    "TODO-houdini.md",
     "TODO-freecad.md",
+    "Krita.md",
+    "TODO-houdini.md",
     "TODO-3ds-Max.md",
     "Home.md",
     "blender.md",
