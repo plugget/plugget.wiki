@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO-3ds-Max.md",
+                "file": "Krita.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TODO-3ds-Max.md",
+                "file": "Krita.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "TODO-3ds-Max.md",
+                "file": "Krita.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "TODO-3ds-Max.md"
+                "file": "Krita.md"
               }
             }
           }
@@ -185,10 +185,10 @@
   },
   "active": "a5fcf42889d6f58c",
   "lastOpenFiles": [
+    "TODO-3ds-Max.md",
     "Krita.md",
     "TODO-freecad.md",
     "TODO-houdini.md",
-    "TODO-3ds-Max.md",
     "Home.md",
     "blender.md",
     "commands.md"
