@@ -19,13 +19,14 @@ features of plugget (see [[commands]])
 - import 
 - info / show
 - upgrade
-
+- favorite / take your preferences with you / save to cloud, e.g. github stars
+- support multiple platforms. github
 
 ### plugget blender addon
-a UI wrapper around plugget. no functionality lives in here, it's just a UI that hooks up all functionality from in plugget.
+a UI wrapper around plugget. no functionality lives in here, it's just a UI that hooks up all functionality from in plugget. [repo](https://github.com/hannesdelbeke/plugget-blender-addon)
 
 ### plugget qt UI
-a generic UI written in qt
+a generic UI written in qt, [repo](https://github.com/hannesdelbeke/plugget-qt-search)
 PRO
 - can be reused in any app. max maya substance blender Unreal ...
 - minimises time spent on writting a new UI for each app
