@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "development.md",
+                "file": "commands.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "development.md",
+                "file": "commands.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "development.md",
+                "file": "commands.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "development.md"
+                "file": "commands.md"
               }
             }
           }
@@ -197,8 +197,8 @@
   },
   "active": "9a4c93fe1d9b71a2",
   "lastOpenFiles": [
-    "commands.md",
     "development.md",
+    "commands.md",
     "Home.md",
     "blender.md",
     "Krita.md",
