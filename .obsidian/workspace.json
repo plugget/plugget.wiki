@@ -113,6 +113,14 @@
               "type": "starred",
               "state": {}
             }
+          },
+          {
+            "id": "c4ed1d45aa87be75",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
           }
         ]
       }
@@ -197,6 +205,7 @@
   },
   "active": "9a4c93fe1d9b71a2",
   "lastOpenFiles": [
+    "infrastructure-schema.md",
     "development.md",
     "commands.md",
     "Home.md",
