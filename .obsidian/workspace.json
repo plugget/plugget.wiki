@@ -13,7 +13,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO-houdini.md",
+                "file": "Maya.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "7ee88ff1943ab297",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maya.md",
                 "mode": "source",
                 "source": false
               }
@@ -37,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "blender.md",
+                "file": "Blender addon.md",
                 "mode": "source",
                 "source": false
               }
@@ -67,8 +79,7 @@
               }
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -142,7 +153,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "commands.md",
+                "file": "Maya.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -159,7 +170,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "commands.md",
+                "file": "Maya.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -182,7 +193,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "commands.md"
+                "file": "Maya.md"
               }
             }
           }
@@ -203,16 +214,17 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "9a4c93fe1d9b71a2",
+  "active": "098336a3c8deedc6",
   "lastOpenFiles": [
+    "Blender addon.md",
+    "Maya.md",
+    "TODO-freecad.md",
+    "TODO-3ds-Max.md",
+    "TODO-houdini.md",
+    "commands.md",
     "infrastructure-schema.md",
     "development.md",
-    "commands.md",
     "Home.md",
-    "blender.md",
-    "Krita.md",
-    "TODO-3ds-Max.md",
-    "TODO-freecad.md",
-    "TODO-houdini.md"
+    "Krita.md"
   ]
 }
