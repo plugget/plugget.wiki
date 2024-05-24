@@ -1,3 +1,5 @@
+The package manifest defines the settings of a [[package]] and lives on the [[package repo]]
+
 - repo_url
 - description
 
