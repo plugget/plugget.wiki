@@ -23,8 +23,18 @@ we can also define extra actions.
     "blender_requirements",
     "blender_addon",
     {
-      "name": "open the tool",
-      "command": "import my_tool;my_tool.show()"
+      "name": "run_py_command",
+      "label": "open the tool",
+      "kwargs": {
+        "command": "import my_tool;my_tool.show()"
+      }
+    },
+    {
+      "name": "run_py_command",
+      "label": "print hello",
+      "kwargs": {
+        "command": "print("hello")"
+      }
     }
   ]
 ```  
