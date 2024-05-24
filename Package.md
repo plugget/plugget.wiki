@@ -33,7 +33,7 @@ we can also define extra actions.
       "name": "run_py_command",
       "label": "print hello",
       "kwargs": {
-        "command": "print("hello")"
+        "command": "print('hello')"
       }
     }
   ]
