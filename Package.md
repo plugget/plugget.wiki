@@ -1,5 +1,8 @@
 - repo_url
 - description
+
+
+- [ ] TODO move default action logic to a json, instead of python code.
 - actions
   - override the default action settings, e.g.  
     the default actions for blender are `blender_requirements` and "blender_addon".  
