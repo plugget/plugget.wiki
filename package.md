@@ -1,0 +1,3 @@
+a package has attributes:
+- actions
+- ...
